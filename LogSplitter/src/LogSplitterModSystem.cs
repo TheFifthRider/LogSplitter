@@ -62,7 +62,7 @@ public class LogSplitterModSystem : ModSystem
         
         if (config.addTimestamp)
         {
-            formattedMessage = $"""{DateTime.Now:yyyy.mm.dd HH:MM:ss} {formattedMessage}""";
+            formattedMessage = $"""{DateTime.Now:yyyy.MM.dd HH:mm:ss} {formattedMessage}""";
         }
         
         return formattedMessage;
